@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Pastoral de Adultos",
+    "descripcion": "",
+    "contacto": "",
+    "redes": [{ "plataforma": "Instagram", "usuario": "cicalasmercedes", "url": "https://www.instagram.com/cicalasmercedes/" }]
+  },
+  {
+    "nombre": "Pastoral Juvenil",
+    "descripcion": "",
+    "contacto": "",
+    "redes": [{ "plataforma": "Instagram", "usuario": "pj_lasmercedes", "url": "https://www.instagram.com/pj_lasmercedes/" }]
+  }
+]

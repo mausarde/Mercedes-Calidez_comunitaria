@@ -1,0 +1,8 @@
+[
+  {
+    "titulo": "Ejemplo de aviso (borrador, no se publica)",
+    "fecha": "2026-12-20",
+    "resumen": "Entrada de prueba para verificar el formato. Cambie publicado a true solo cuando el aviso esté aprobado por el validador.",
+    "publicado": false
+  }
+]

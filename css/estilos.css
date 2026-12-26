@@ -1,0 +1,90 @@
+/* Propuesta 3: Calidez Comunitaria y Cercanía */
+:root{
+  --crema:#F7F5F0; --petroleo:#23484A; --petroleo-oscuro:#1A3638;
+  --terracota:#B85D43; --terracota-oscuro:#8E452F; --texto:#2B2623;
+  --linea:#E4DCCF; --suave:#E8EFEE; --radio:14px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--crema);color:var(--texto);font:400 1.0625rem/1.65 "Nunito Sans",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--petroleo);text-underline-offset:3px}
+a:hover{color:var(--terracota-oscuro)}
+:focus-visible{outline:3px solid var(--terracota);outline-offset:3px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--petroleo);line-height:1.2;font-weight:600;margin:0 0 .6rem}
+h1{font-size:clamp(2rem,4.5vw,3rem)}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:1.25rem}
+h3{font-size:1.25rem}
+p{margin:0 0 .75rem}
+.contenedor{width:min(1120px,calc(100% - 2.5rem));margin-inline:auto}
+section{padding:3.5rem 0}
+.seccion-alt{background:#EFEBE3}
+.skip-link{position:absolute;left:1rem;top:-100px;background:var(--petroleo);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:100}
+.skip-link:focus{top:1rem}
+
+/* Encabezado */
+.site-header{position:sticky;top:0;z-index:50;background:var(--crema);border-bottom:1px solid var(--linea)}
+.barra{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:72px}
+.marca{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--petroleo)}
+.logo{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid var(--terracota);background:#fff}
+.marca-texto strong{display:block;font-family:Fraunces,Georgia,serif;font-size:1.05rem;line-height:1.2}
+.marca-texto span{font-size:.9rem}
+.menu ul{display:flex;gap:.25rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.menu a{display:block;padding:.5rem .8rem;border-radius:999px;text-decoration:none;color:var(--texto);font-weight:600}
+.menu a:hover{background:var(--suave);color:var(--petroleo)}
+.menu-toggle{display:none;align-items:center;gap:.4rem;padding:.5rem .9rem;border:2px solid var(--petroleo);background:transparent;color:var(--petroleo);border-radius:999px;font:inherit;font-weight:700;cursor:pointer}
+.icono-sm{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+@media (max-width:900px){
+  .menu-toggle{display:inline-flex}
+  .menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--crema);border-bottom:1px solid var(--linea);padding:.5rem 1.25rem 1rem}
+  .menu.abierto{display:block}
+  .menu ul{flex-direction:column}
+  .menu a{padding:.75rem 1rem}
+}
+
+/* Componentes */
+.boton{display:inline-flex;align-items:center;padding:.8rem 1.4rem;border-radius:999px;border:2px solid var(--petroleo);background:var(--petroleo);color:#fff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.boton:hover{background:var(--petroleo-oscuro);border-color:var(--petroleo-oscuro);color:#fff}
+.boton-secundario{background:transparent;color:var(--petroleo)}
+.boton-secundario:hover{background:var(--petroleo);color:#fff}
+.hero{padding:3.5rem 0 2.5rem}
+.hero-grid{display:grid;gap:2.5rem;grid-template-columns:1.1fr .9fr;align-items:center}
+.hero-imagen{margin:0}
+.hero-imagen img{border-radius:var(--radio);aspect-ratio:1024/488;object-fit:cover;width:100%}
+.hero .acciones{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.5rem}
+.etiqueta{color:var(--terracota-oscuro);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;margin-bottom:.5rem}
+.grilla{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));list-style:none;padding:0;margin:0}
+.dos-col{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tarjeta{display:block;background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:1.4rem;box-shadow:0 2px 10px rgba(43,38,35,.06);color:var(--texto);text-decoration:none}
+a.tarjeta:hover{border-color:var(--terracota);color:var(--texto)}
+.borde-superior{border-top:4px solid var(--terracota)}
+.icono{width:44px;height:44px;margin-bottom:.75rem;color:var(--terracota);fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tabla{width:100%;border-collapse:collapse;margin-top:.5rem}
+.tabla th,.tabla td{text-align:left;padding:.55rem 0;border-bottom:1px solid var(--linea);vertical-align:top}
+.tabla th{color:var(--petroleo);font-weight:700;width:50%;padding-right:1rem}
+.lista-limpia{list-style:none;padding:0;margin:0 0 .75rem}
+.lista-redes{list-style:none;padding:0;margin:.5rem 0 0;display:flex;flex-direction:column;gap:.35rem}
+.foto{margin:0}
+.foto img{border-radius:var(--radio);width:100%;height:auto}
+.foto figcaption{font-size:.9rem;margin-top:.4rem}
+.pendiente{background:#FBEDE6;border:1px dashed var(--terracota);border-radius:6px;padding:.1rem .45rem;color:var(--texto);font-style:italic}
+.estado{background:var(--suave);padding:.8rem 1rem;border-radius:10px;margin:0}
+.estado:empty{display:none}
+
+/* Formulario */
+.formulario{display:grid;gap:1rem;max-width:560px}
+.formulario label{display:block;font-weight:700;margin-bottom:.3rem}
+.formulario input:not([type=checkbox]),.formulario textarea{width:100%;padding:.7rem;border:1px solid #8C8074;border-radius:10px;background:#fff;color:var(--texto);font:inherit}
+.consentimiento{display:flex;gap:.6rem;align-items:flex-start}
+.consentimiento input{margin-top:.35rem;width:1.1rem;height:1.1rem;flex:none}
+.consentimiento label{font-weight:400;margin:0}
+
+/* Pie */
+.pie{background:var(--petroleo);color:#F3EFE8;padding:3rem 0 1.5rem;margin-top:3rem}
+.pie a{color:#fff}
+.pie h2{color:#fff;font-size:1.2rem}
+.pie .pendiente{background:transparent;color:#F3EFE8;border-color:#E9A58E}
+.pie-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.pie-legal{border-top:1px solid rgba(255,255,255,.25);margin-top:2rem;padding-top:1rem;font-size:.9rem}
+.pie-legal a{color:#fff}
